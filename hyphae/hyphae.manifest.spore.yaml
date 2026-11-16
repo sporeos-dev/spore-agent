@@ -99,7 +99,6 @@ api:
         type: string
         description: Absolute path to the binary to execute.
         required: true
-    outputs: []
 
   - name: hkill
     description: Send SIGTERM to a user-space process, escalating to SIGKILL
@@ -112,7 +111,3 @@ api:
         type: string
         description: PID of the process to terminate.
         required: true
-    outputs: []
-
-topics: []
-permissions: []
